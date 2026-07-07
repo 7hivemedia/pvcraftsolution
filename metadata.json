@@ -1,0 +1,6 @@
+{
+  "name": "PVCraft Solution",
+  "description": "Modern, premium website for PVCraft Solution, a solar panel installation and renewable energy startup, including a savings estimator and solar consultation form.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
